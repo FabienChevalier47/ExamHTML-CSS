@@ -3,10 +3,252 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css" />
+    <meta name="Un cv en ligne">
+    <title>CV en ligne</title>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <p>test</p>
+    <header>
+      <img src="assets/icons/logo.svg" alt="Logo développeur" />
+      <nav aria-label="Navigation principale">
+        <ul>
+         <li class="navy"><a href="#accueil" class="textvert">Accueil</a></li>
+         <li class="navy"><a href="#competences">Compétences</a></li>
+         <li class="navy"><a href="#exp">Expériences</a></li>
+         <li class="navy"><a href="#projets">Projets</a></li>
+         <li class="navy"><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="cartverte" href="donquichott2@hotmail.fr">Contactez-moi</a>
+    </header>
+    <main>
+      <section id="accueil">
+        <div>
+          <h1>Fabien Chevalier</h1>
+          <h2 class="textvert">Développeur Web et Web Mobile</h2>
+          <p>
+            Développeur Web & Web Mobile en formation Titre Professionnel DWWM,
+            je conçois des interfaces modernes, responsives et accessibles
+            conformes aux standards W3C et WCAG 2.1.
+           </p>
+           <p class="boutons">
+             <a href="#contact" id="bcontact">Contactez-moi</a>
+             <a href="#projets" id="bprojets">Voir mes projets</a>
+          </p>
+        </div>
+        <img src="assets/images/portrait.png" alt="mon portrait" width="300px" height="auto" />
+      </section>
+      <section id="competences">
+        <h2>Compétences</h2>
+        <ul>
+          <li class="pilb">HTML5 Sémantique</li>
+          <li class="pilb">CSS3 / Flexbox</li>
+          <li class="pilb">CSS Grid</li>
+          <li class="pilb">Responsive Design</li>
+          <li class="pilb">Animations CSS</li>
+          <li class="pilv">Accessibilité WCAG</li>
+          <li class="pilv">Validation W3C</li>
+          <li class="pilv">Git / GitHub</li>
+          <li class="pilv">Maquettage Figma</li>
+          <li class="pilg">JavaScript</li>
+          <li class="pilg">PHP Orienté Objet</li>
+          <li class="pilg">SQL / MariaDB</li>
+        </ul>
+      </section>
+      <section id="exp">
+        <h2>Expériences &amp; Formations</h2>
+        <article>
+          <p><time datetime="2026">2026</time> – Présent</p>
+          <div>
+            <h3>Formation Titre Professionnel DWWM</h3>
+            <p class="textvert">GRETA Orléans</p>
+            <p>
+              Conception d'interfaces web statiques et dynamiques responsives,
+              validation W3C, accessibilité WCAG et développement back-end PHP /
+              SQL.
+            </p>
+          </div>
+        </article>
+        <article>
+          <p>
+            <time datetime="2024">2024</time> –
+            <time datetime="2026">2026</time>
+          </p>
+          <div>
+            <h3>Intégrateur Web Junior</h3>
+            <p class="textvert">Studio Digital Centre</p>
+            <p>
+              Intégration de maquettes Figma en HTML5 et CSS3, maintenance de
+              sites vitrines et optimisation des performances mobiles.
+            </p>
+          </div>
+        </article>
+        <article>
+          <p>
+            <time datetime="2022">2022</time> –
+            <time datetime="2024">2024</time>
+          </p>
+          <div>
+            <h3>Assistant Support Numérique</h3>
+            <p class="textvert">TechServices Loiret</p>
+            <p>
+              Accompagnement des utilisateurs, rédaction de guides techniques et
+              création de pages intranet accessibles.
+            </p>
+          </div>
+        </article>
+      </section>
+      <section id="projets">
+        <h2>Projets</h2>
+        <article>
+          <figure>
+            <img src="assets/images/atelier.png" alt="le site de l'Atelier" />
+            <figcaption></figcaption>
+          </figure>
+          <h3>Projet 01 — Café L'Atelier</h3>
+          <p>
+            Site vitrine responsive pour un torréfacteur artisanal avec carte
+            interactive accessible.
+          </p>
+          <ul>
+            <li class="pilbb">HTML5</li>
+            <li class="pilvv">Flexbox</li>
+            <li class="pilgg">WCAG</li>
+          </ul>
+          <a href="#projets" class="textvert">Voir le projet →</a>
+        </article>
+        <article>
+          <figure>
+            <img src="assets/images/webzine.png" alt="la webzine" />
+            <figcaption></figcaption>
+          </figure>
+          <h3>Projet 02 — Webzine Tech</h3>
+          <p>
+            Mise en page éditoriale multi-colonnes réalisée en CSS Grid avec
+            transitions douces
+          </p>
+          <ul>
+            <li class="pilbb">CSS Grid</li>
+            <li class="pilvv">W3C</li>
+            <li class="pilgg">Animations</li>
+          </ul>
+          <a href="#projets" class="textvert">Voir le projet →</a>
+        </article>
+        <article>
+          <figure>
+            <img src="assets/images/galerie.png" alt="galerie de photos" />
+            <figcaption></figcaption>
+          </figure>
+          <h3>Projet 03 — Galerie Photo</h3>
+          <p>
+            Portfolio photographique responsive optimisé mobile-first avec
+            mode mouvement réduit.
+          </p>
+          <ul>
+            <li class="pilbb">HTML5</li>
+            <li class="pilvv">CSS3</li>
+            <li class="pilgg">Responsive</li>
+          </ul>
+          <a href="#projets" class="textvert">Voir le projet →</a>
+        </article>
+      </section>
+      <section id="contact">
+        <div>
+        <h2>Contact</h2>
+          <p>
+            Un projet, une opportunité de stage ou d'emploi ? N'hésitez pas à me
+            contacter.
+          </p>
+          <address>
+            <img src="assets/icons/phone.svg" alt="" />
+            <p>
+              <span>Téléphone</span>
+              <a>06 00 00 00 00</a>
+            </p>
+            <img src="assets/icons/mail.svg" alt="" />
+            <p>
+              <span>E-mail</span>
+              <a>fab@example.com</a>
+            </p>
+            <img src="assets/icons/map-pin.svg" alt="" />
+            <p>
+              <span>Localisation</span>
+              <a>Orléans, France</a>
+            </p>
+            <img src="assets/icons/web.svg" alt="" />
+            <p>
+              <span>GitHub</span>
+              <a>github.com/FabienChevalier47</a>
+            </p>
+          </address>
+        </div>
+        <form>
+          <label for="nom">Nom</label>
+          <input
+            type="text"
+            id="nom"
+            name="nom"
+            autocomplete="family-name"
+            placeholder="Ex.Marie"
+            required
+          />
+          <label for="prenom">Prénom</label>
+          <input
+            type="text"
+            id="prenom"
+            name="prenom"
+            autocomplete="given-name"
+            placeholder="Dupont"
+            required
+          />
+          <label for="mail">Adresse e-mail</label>
+          <input
+            type="email"
+            id="mail"
+            name="mail"
+            autocomplete="email"
+            placeholder="marie.dupont@exemple.fr"
+            required
+          />
+          <label for="phone">Téléphone</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            autocomplete="tel"
+            pattern="0[1-9](?: [0-9]{2}){4}"
+            required />
+          <label for="topic">sujet</label>
+          <input
+            type="text"
+            id="topic"
+            name="topic"
+            placeholder="Votre sujet"
+            required
+          />
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            cols="80"
+            rows="4"
+            placeholder="Votre message..."
+            required
+          ></textarea>
+          <button type="submit" class="cartverte">Envoyez le message</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <img src="assets/icons/logo.svg" al="logo développeur"></img>
+      <small>© 2026 Fabien Chevalier — Tous droits réservés</small>
+      <nav aria-label="Réseaux sociaux">
+        <ul>
+          <li><a></a></li>
+          <li><a></a></li>
+          <li><a></a></li>
+        </ul>
+      </nav>
+    </footer>
   </body>
 </html>

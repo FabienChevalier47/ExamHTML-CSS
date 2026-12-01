@@ -1,0 +1,236 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+.textvert {
+  color: #0f766e;
+}
+.cartverte {
+  background-color: #0f766e;
+  color: white;
+  border-radius: 8px; /*bords arrondis*/
+  padding: 0.5rem;
+  font-weight: bold;
+}
+a {
+  text-decoration: none;
+  color: #334155;
+}
+li {
+  list-style: none;
+}
+main section {
+  padding: 2rem 8%; /*haut et bas 2rem et gauche/droite 8% pour toutes les sections*/
+}
+h1,
+h2,
+h3 {
+  padding: 0.8em 0; /*padding haut/bas uniquement*/
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 8%;
+}
+header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 1rem;
+}
+#accueil {
+  background-color: #f1f5f9;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+#accueil > div {
+  width: 48%;
+  display: flex;
+  flex-direction: column;
+  padding: 3rem;
+  text-align: center;
+  align-items: flex-start;
+  text-align: left;
+  gap: 15px;
+  width: 55%;
+}
+#accueil img {
+  width: 250px;
+  height: 250px;
+  border-radius: 48%;
+  object-fit: cover;
+  flex-shrink: 0;
+  align-self: center;
+  margin-left: 2rem;
+}
+.boutons {
+  display: flex;
+  gap: 50px;
+  justify-content: space-between;
+}
+#bcontact {
+  background-color: black;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+#bprojets {
+  border: 2px solid #0f766e;
+  padding: 0.5rem;
+  color: #0f766e;
+  border-radius: 8px;
+  font-weight: bold;
+}
+#competences ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  text-decoration: none;
+  gap: 15px;
+}
+#competences ul a {
+  text-decoration: none;
+}
+.pilb {
+  background-color: #1e6091;
+  color: white;
+  border-radius: 15px;
+  padding: 0.5rem;
+  font-weight: bold;
+}
+.pilv {
+  background-color: #0f766e;
+  color: white;
+  border-radius: 15px;
+  padding: 0.5rem;
+  font-weight: bold;
+}
+.pilg {
+  background-color: #475569;
+  color: white;
+  border-radius: 15px;
+  padding: 0.5rem;
+  font-weight: bold;
+}
+#projets {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+#projets h2 {
+  /*pour que le titre prenne toute la place à sa ligne*/
+  flex-basis: 100%;
+  text-align: center;
+}
+#projets article {
+  width: 29%;
+  padding: 9px;
+  border: 2px solid #d3d3d3;
+  border-radius: 13px;
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+#projets img {
+  /*l'image déborde pas*/
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+.pilbb {
+  background-color: #1e6091;
+  color: white;
+  border-radius: 15px;
+  padding: 0.2rem;
+  font-weight: bold;
+}
+.pilvv {
+  background-color: #0f766e;
+  color: white;
+  border-radius: 15px;
+  padding: 0.2rem;
+  font-weight: bold;
+}
+.pilgg {
+  background-color: #475569;
+  color: white;
+  border-radius: 15px;
+  padding: 0.2rem;
+  font-weight: bold;
+}
+article ul {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+}
+#exp {
+  display: flex;
+}
+#contact {
+  background-color: #f1f5f9;
+  display: flex;
+  gap: 20px;
+}
+#contact div {
+  width: 48%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#contact address {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap; /* pour avoir deux éléments (img et p) en ligne*/
+  gap: 15px;
+  font-style: normal;
+}
+#contact address img {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+#contact address p {
+  width: 80%;
+}
+#contact address a {
+  display: block;
+}
+#contact address p {
+  font-weight: bold;
+  width: calc(
+    100% - 47px
+  ); /*pour que l'icone ait la place de se mettre à gauche*/
+}
+span {
+  color: #475569;
+  font-size: 14px;
+}
+#contact form {
+  align-self: flex-start;
+  background-color: white;
+  border: 2px solid #d3d3d3;
+  border-radius: 13px;
+  width: 48%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 1.1rem;
+}
+form label {
+  font-weight: bold;
+}
+footer {
+  padding: 1rem 8%;
+  display: flex;
+}
