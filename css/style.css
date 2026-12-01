@@ -24,7 +24,7 @@ li {
   list-style: none;
 }
 main section {
-  padding: 2rem 8%; /*haut et bas 2rem et gauche/droite 8% pour toutes les sections*/
+  padding: 2rem 8%; /*haut et bas 2rem et gauche/droite 8% pour toutes les sections (j'en ai mis dans le header/footer aussi*/
 }
 h1,
 h2,
@@ -176,6 +176,25 @@ article ul {
 }
 #exp {
   display: flex;
+  flex-direction: column;
+}
+#exp h2 {
+  flex-basis: 100%;
+  text-align: center;
+}
+#exp article {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+#exp article > p {
+  /*alignement du texte*/
+  width: 140px;
+  flex-shrink: 0;
+}
+#exp article h3 {
+  padding-top: 0;
 }
 #contact {
   background-color: #f1f5f9;
@@ -231,6 +250,43 @@ form label {
   font-weight: bold;
 }
 footer {
+  background-color: #475569;
+  color: white;
   padding: 1rem 8%;
   display: flex;
+  justify-content: space-between;
+}
+footer nav ul {
+  display: flex;
+  gap: 10px;
+}
+footer nav img {
+  width: 32px;
+}
+
+@media screen and (max-width: 900px) {
+  header {
+    flex-direction: column;
+  }
+  header nav ul {
+    flex-direction: column;
+  }
+  #accueil {
+    flex-direction: column;
+  }
+  #competences {
+    flex-direction: column;
+  }
+  #exp {
+    flex-direction: column;
+  }
+  #contact {
+    flex-direction: column;
+  }
+  footer {
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 600px) {
 }
