@@ -265,28 +265,56 @@ footer nav img {
 }
 
 @media screen and (max-width: 900px) {
-  header {
-    flex-direction: column;
-  }
-  header nav ul {
-    flex-direction: column;
-  }
-  #accueil {
-    flex-direction: column;
-  }
-  #competences {
-    flex-direction: column;
-  }
-  #exp {
-    flex-direction: column;
-  }
-  #contact {
-    flex-direction: column;
-  }
-  footer {
-    flex-direction: column;
-  }
 }
 
 @media screen and (max-width: 600px) {
+  header,
+  header nav ul,
+  #accueil,
+  #contact,
+  footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  #accueil > div,
+  #contact > div,
+  #contact form,
+  #projets article {
+    /*que la texte à coté de l'image, les infos à coté du formulaire, le formulaire, et les cartes de projets prennent toute la largeur*/
+    width: 100%;
+  }
+
+  #accueil > div {
+    padding: 0;
+  }
+
+  #accueil img {
+    width: 180px; /*que l'image ne déborde pas de l'écran*/
+    height: 180px;
+    margin: 0;
+  }
+
+  #projets {
+    flex-direction: column;
+  }
+
+  #exp article {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .boutons {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  main section {
+    padding: 1rem 5%; /*reduire la marge donnée au sections en desktop*/
+  }
+
+  #contact textarea {
+    width: 100%;
+  }
 }
